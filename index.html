@@ -1,0 +1,377 @@
+\<!DOCTYPE html>
+
+\<html lang="es">
+
+\<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Mis XV Años | Amparo</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda&family=Great+Vibes&display=swap" rel="stylesheet">
+```
+
+\</head>
+
+\<body>
+    ```
+<section class="portada">
+
+    <div class="contenido-portada">
+
+        <p class="texto-superior">UNA NOCHE PARA RECORDAR</p>
+
+        <h1>Amparo</h1>
+
+        <p class="mis">MIS</p>
+
+        <h2>XV AÑOS</h2>
+
+        <p class="fecha">16 · 01 · 2027</p>
+
+        <button class="boton-entrada" onclick="abrirInvitacion()">
+    ABRIR INVITACIÓN
+</button>
+
+    </div>
+
+</section>
+<!-- REPRODUCTOR DE MÚSICA -->
+<section class="musica" id="musica">
+
+    <p class="etiqueta">UNA CANCIÓN ESPECIAL</p>
+
+    <h2>La música de esta noche</h2>
+
+    <p class="texto-musica">
+        Una melodía para acompañar este momento tan especial.
+    </p>
+
+    <button class="boton-musica" id="botonMusica">
+        ▶ REPRODUCIR CANCIÓN
+    </button>
+
+    <audio id="cancionXV" src="assets/audio/cancion.mp3"></audio>
+
+</section>
+<section class="segunda-seccion" id="invitacion">
+
+    <p class="etiqueta">UNA CELEBRACIÓN ESPECIAL</p>
+
+    <h2 class="aparecer">Un dia para recordar</h2>
+
+    <p class="mensaje">
+        Hay momentos que se convierten en recuerdos
+        para toda la vida. Hoy quiero compartir contigo
+        uno de los más especiales: la celebración
+        de mis XV años.
+    </p>
+
+    <div class="familia">
+
+        <p class="subtitulo-familia">
+            CON LA BENDICIÓN DE MIS PADRES
+        </p>
+
+        <h3>Alejandro Ibarra Cervantes</h3>
+
+        <h3>Celina Deyanira Treviño Baldazo</h3>
+
+        <div class="separador">✧</div>
+
+        <p class="subtitulo-familia">
+            Y EL CARIÑO DE MIS ABUELOS
+        </p>
+
+        <h3>Jaime Omar Treviño Martínez</h3>
+
+        <h3>Teresa Baldazo Martínez</h3>
+
+        <h3>Jesús Jaime Ávila</h3>
+
+        <h3>Teresa Cervantes Guerrero</h3>
+
+    </div>
+
+    <div class="agradecimiento">
+
+        <h2 class="aparecer">Con amor y gratitud</h2>
+
+        <p>
+            Gracias por acompañarme, por su amor,
+            sus enseñanzas y por formar parte
+            de mi historia. Este día también
+            es especial gracias a ustedes.
+        </p>
+
+    </div>
+
+</section>
+<!-- CUENTA REGRESIVA -->
+<section class="contador">
+    <p class="etiqueta">LA CUENTA REGRESIVA HA COMENZADO</p>
+
+    <h2 class="aparecer">Falta muy poco...</h2>
+
+    <div class="tiempo">
+        <div>
+            <span id="dias">00</span>
+            <p>DÍAS</p>
+        </div>
+
+        <div>
+            <span id="horas">00</span>
+            <p>HORAS</p>
+        </div>
+
+        <div>
+            <span id="minutos">00</span>
+            <p>MINUTOS</p>
+        </div>
+
+        <div>
+            <span id="segundos">00</span>
+            <p>SEGUNDOS</p>
+        </div>
+    </div>
+
+    <p class="frase-contador">16 · 01 · 2027</p>
+</section>
+<!-- CEREMONIA RELIGIOSA -->
+<section class="evento">
+    <p class="etiqueta">PRIMER MOMENTO</p>
+    <h2 class="aparecer">Ceremonia religiosa</h2>
+
+    <p class="detalle-evento">
+        Acompáñame a recibir la bendición en este día tan especial.
+    </p>
+
+    <div class="datos-evento">
+        <p>16 DE ENERO DE 2027</p>
+        <p>HORA: 6:00pm </p>
+        <p>LUGAR: Puerta Del Cielo</p>
+    </div>
+
+    <a href="https://maps.app.goo.gl/QC656DQ88kkFTdEF6"
+   target="_blank"
+   class="boton-ubicacion">
+   VER UBICACIÓN
+</a>
+</section>
+
+<!-- RECEPCIÓN -->
+<section class="evento recepcion">
+    <p class="etiqueta">SEGUNDO MOMENTO</p>
+    <h2 class="aparecer">La celebración</h2>
+
+    <p class="detalle-evento">
+        Después de la ceremonia, te espero para celebrar juntos una noche inolvidable.
+    </p>
+
+    <div class="datos-evento">
+        <p>16 DE ENERO DE 2027</p>
+        <p>HORA: 8:00pm </p>
+        <p>LUGAR: Casino Montecarlo</p>
+        <p>SABINAS HIDALGO, NUEVO LEÓN</p>
+    </div>
+
+    <a href="https://maps.app.goo.gl/1VohWEoYaQxo49xn8"
+   target="_blank"
+   class="boton-ubicacion">
+   VER UBICACIÓN
+</a>
+</section>
+<!-- ITINERARIO -->
+<section class="itinerario">
+
+    <p class="etiqueta">UNA NOCHE PARA RECORDAR</p>
+    <h2 class="aparecer">Itinerario</h2>
+
+    <p class="introduccion-itinerario">
+        Cada momento está preparado para compartir una noche inolvidable.
+    </p>
+
+    <div class="linea-tiempo">
+
+        <div class="momento">
+            <span class="numero">01</span>
+            <div>
+                <h3>Ceremonia</h3>
+                <p>6:00pm</p>
+            </div>
+        </div>
+
+        <div class="momento">
+            <span class="numero">02</span>
+            <div>
+                <h3>Recepcion</h3>
+                <p>8:00pm</p>
+            </div>
+        </div>
+
+        <div class="momento">
+            <span class="numero">03</span>
+            <div>
+                <h3>Vals</h3>
+                <p>8:30pm</p>
+            </div>
+        </div>
+
+        <div class="momento">
+            <span class="numero">04</span>
+            <div>
+                <h3>Cena</h3>
+                <p>9:30pm</p>
+            </div>
+        </div>
+
+        <div class="momento">
+            <span class="numero">05</span>
+            <div>
+                <h3>Hora de bailar</h3>
+                <p>10:30pm</p>
+            </div>
+        </div>
+
+        <div class="momento">
+            <span class="numero">06</span>
+            <div>
+                <h3>Termina la fiesta</h3>
+                <p>1:00am</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- DRESS CODE -->
+<section class="dresscode">
+
+    <p class="etiqueta">EL ESTILO DE LA NOCHE</p>
+
+    <h2 class="aparecer">Dress Code</h2>
+
+    <div class="adorno-dresscode">✧</div>
+
+    <h3>FORMAL</h3>
+    <h3> SE RESERVA EL COLOR PLATA Y GRIS PARA LA QUINCEAÑERA</h3>
+
+    <p class="texto-dresscode">
+        Nos encantará que nos acompañes con tu mejor atuendo
+        para celebrar juntos esta noche tan especial.
+    </p>
+
+    <p class="nota-dresscode">
+        Gracias por formar parte de este momento.
+    </p>
+
+</section>
+<!-- GALERÍA DE FOTOGRAFÍAS -->
+<section class="galeria">
+
+
+    <h2 class="aparecer">Mi galeria</h2>
+
+    <p class="texto-galeria">
+        Una pequeña colección 
+    </p>
+
+    <!-- FOTOGRAFÍA PRINCIPAL -->
+    <div class="foto-principal">
+        <img src="assets/images/foto1.jpg" alt="Fotografía de Amparo">
+    </div>
+
+    <p class="frase-galeria">
+        Un día, un sueño y mil recuerdos por vivir.
+    </p>
+
+    <!-- COLECCIÓN DE FOTOGRAFÍAS -->
+    <div class="fotos-secundarias">
+
+        <img src="assets/images/foto2.jpg" alt="Recuerdo de Amparo">
+
+        <img src="assets/images/foto3.jpg" alt="Recuerdo de Amparo">
+
+        <img src="assets/images/foto4.jpg" alt="Recuerdo de Amparo">
+
+    </div>
+
+    <!-- RECUERDO DE INFANCIA -->
+    <div class="recuerdo-infancia">
+
+        <img src="assets/images/foto5.jpg" alt="Fotografía de infancia">
+
+        <p>Y pensar que aquella pequeña soñaba con este día...</p>
+
+    </div>
+
+</section>
+<!-- VISOR DE FOTOGRAFÍAS -->
+<div class="visor-fotos" id="visorFotos">
+
+    <button class="cerrar-visor" id="cerrarVisor">
+        &times;
+    </button>
+
+    <img id="imagenAmpliada" src="" alt="Fotografía ampliada">
+
+</div>
+<!-- CONFIRMACIÓN DE ASISTENCIA -->
+<section class="confirmacion">
+
+    <p class="etiqueta">SERÁ UN PLACER CONTAR CONTIGO</p>
+
+    <h2 class="aparecer">¿Nos acompañas?</h2>
+
+    <p class="texto-confirmacion">
+        Tu presencia hará que esta noche sea aún más especial.
+        Por favor, confirma tu asistencia.
+    </p>
+
+    <a
+    href="https://wa.me/528246205555?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20los%20XV%20a%C3%B1os%20de%20Amparo.%20Muchas%20gracias%20por%20la%20invitaci%C3%B3n."
+    target="_blank"
+    class="boton-confirmacion"
+    id="botonRSVP">
+
+    CONFIRMAR ASISTENCIA
+
+</a>
+
+    <p class="fecha-confirmacion">
+        FAVOR DE CONFIRMAR ANTES DEL 7-01-2027
+    </p>
+
+</section>
+<!-- CIERRE DE LA INVITACIÓN -->
+<footer class="cierre">
+
+    <p class="etiqueta">CON MUCHO CARIÑO</p>
+
+    <h2 class="aparecer">Amparo</h2>
+
+    <p class="mis-xv-cierre">MIS XV AÑOS</p>
+
+    <div class="adorno-cierre">✧</div>
+
+    <p class="mensaje-cierre">
+        Gracias por ser parte de mi historia
+        y acompañarme a celebrar un momento
+        que guardaré siempre en mi corazón.
+    </p>
+
+    <p class="fecha-cierre">16 · 01 · 2027</p>
+
+    <p class="final-cierre">¡TE ESPERO!</p>
+
+</footer>
+<script src="js/script.js"></script>
+```
+
+\</body>
+
+\</html>
